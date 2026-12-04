@@ -24,6 +24,10 @@
 {{- if hugo.IsMultilingual }}
 {{- $langSwitcher := resources.Get "js/lang-switcher.js" | js.Build (dict "minify" true) | fingerprint -}}
 <script type="module" src="{{ $langSwitcher.RelPermalink }}" integrity="{{ $langSwitcher.Data.Integrity }}" crossorigin="anonymous"></script>
+{{- /* Loads the flag font only where flags would show as letters; see js/flag-emoji.js. */}}
+{{- $flagFont := resources.Get "fonts/twemoji-country-flags.woff2" | fingerprint -}}
+{{- $flagEmoji := resources.Get "js/flag-emoji.js" | js.Build (dict "minify" true) | fingerprint -}}
+<script type="module" src="{{ $flagEmoji.RelPermalink }}" integrity="{{ $flagEmoji.Data.Integrity }}" crossorigin="anonymous" data-flag-font="{{ $flagFont.RelPermalink }}"></script>
 {{- end }}
 {{- if and (eq .Kind "page") (strings.Contains .Content "<pre") }}
 {{- $codeCopy := resources.Get "js/code-copy.js" | js.Build (dict "minify" true) | fingerprint -}}

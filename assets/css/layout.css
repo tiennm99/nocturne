@@ -79,6 +79,7 @@ main,
 .lang-switcher summary:hover,
 .lang-switcher[open] summary { color: var(--nocturne-fg); border-color: var(--nocturne-fg-muted); }
 .lang-switcher summary svg { width: 1rem; height: 1rem; }
+.lang-flag { font-family: "Twemoji Country Flags", "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif; line-height: 1; }
 .lang-switcher-menu {
   position: absolute;
   inset-inline-end: 0;

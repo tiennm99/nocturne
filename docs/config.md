@@ -201,6 +201,7 @@ A post gets a TOC when all of these hold: `params.toc.enable` is not `false`, th
 A single-language site needs only `languageCode` and `defaultContentLanguage` from the required block (Hugo 0.158 and later also accept `locale`, and the theme reads either). For more than one language, add a `languages:` map to the site config (see [Hugo's multilingual docs](https://gohugo.io/content-management/multilingual/)); the theme then:
 
 - renders a language dropdown in the header that lists only the languages the current page exists in, so an untranslated post shows just its own language;
+- shows a language's flag before its name in that dropdown, and the current language's flag in place of the globe icon, when the language sets `params.flag` to an emoji (for example `params: { flag: 🇻🇳 }` under `languages.vi`). Windows has no flag emoji, so there the theme loads a 77 kB flag-only font (Twemoji, CC BY 4.0) the first time a flag is drawn; other systems never download it;
 - remembers the reader's pick in `localStorage` (`lang`) and, on later visits, opens the page's translation in that language when one exists;
 - emits `<link rel="alternate" hreflang>` for every translation plus `x-default` pointing at the page's own version in `defaultContentLanguage` (none when the page has no such translation). Paginated pages after the first emit no alternates and never redirect, since the other language's page N may not exist.
 

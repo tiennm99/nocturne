@@ -2,6 +2,8 @@
   Language dropdown. Hidden on single-language sites.
   Lists only the languages the current page exists in (the page plus its
   translations), so a post with no translation shows just its own language.
+  A language's optional `params.flag` (an emoji) shows before its name, and
+  the current language's flag replaces the globe icon.
   js/lang-switcher.js stores the chosen language; the inline script in
   head.html sends later visits to that language's translation when one exists.
 */ -}}
@@ -9,7 +11,9 @@
 {{- $current := .Language.Name -}}
 <details class="lang-switcher" data-lang-switcher>
   <summary aria-label="{{ i18n "language" | default "Language" }}: {{ partial "compat/lang-label.html" .Language | default (upper $current) }}">
-    {{ partialCached "icon.html" "globe" "globe" }}<span class="lang-switcher-current">{{ upper $current }}</span>
+    {{- with site.Params.flag }}<span class="lang-flag" aria-hidden="true">{{ . }}</span>
+    {{- else }}{{ partialCached "icon.html" "globe" "globe" }}{{ end -}}
+    <span class="lang-switcher-current">{{ upper $current }}</span>
   </summary>
   <ul class="lang-switcher-menu">
     {{- range .AllTranslations }}
@@ -17,6 +21,7 @@
     <li>
       <a href="{{ .RelPermalink }}" hreflang="{{ $lang }}" lang="{{ $lang }}" data-lang="{{ $lang }}"
         {{- if eq $lang $current }} aria-current="page"{{ end }}>
+        {{- with .Site.Params.flag }}<span class="lang-flag" aria-hidden="true">{{ . }}</span> {{ end -}}
         {{- partial "compat/lang-label.html" .Language | default (upper $lang) -}}
       </a>
     </li>

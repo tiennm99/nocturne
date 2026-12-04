@@ -2,6 +2,17 @@
 
 nocturne has no tagged releases; sites import `main` as a Hugo Module. Version entries below record the earlier standalone releases, when the theme was named tsuki; later changes are grouped under dated headings. Format follows [Keep a Changelog](https://keepachangelog.com/).
 
+## 2026-12-04 — flags in the language switcher
+
+### Added
+
+- A language's optional `params.flag` (an emoji) shows before its name in the language dropdown; the current language's flag replaces the globe icon on the button. Languages without one look as before.
+- On browsers with color emoji but no flags (Windows), `js/flag-emoji.js` loads the bundled Twemoji Country Flags font (CC BY 4.0, `assets/fonts/`) for those flags, so they do not show as two letters.
+
+### Changed
+
+- The header actions run search, language switcher, theme toggle: search, the most used, sits next to the menu, and the two settings sit together at the end.
+
 ## 2026-12-04 — tags only at the bottom of a post
 
 ### Changed

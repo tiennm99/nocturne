@@ -71,3 +71,5 @@ Modern evergreen browsers. View Transitions and `:has()` are progressive enhance
 ## License
 
 [Apache-2.0](LICENSE)
+
+The bundled flag font, `assets/fonts/twemoji-country-flags.woff2`, is Twemoji art under CC BY 4.0; see [its license note](assets/fonts/LICENSE-twemoji-country-flags.md).
