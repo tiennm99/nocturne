@@ -2,6 +2,12 @@
 
 nocturne has no tagged releases; sites import `main` as a Hugo Module. Version entries below record the earlier standalone releases, when the theme was named tsuki; later changes are grouped under dated headings. Format follows [Keep a Changelog](https://keepachangelog.com/).
 
+## 2026-12-04 — pinned archive headings
+
+### Changed
+
+- On the archive page, the current year and month headings stay pinned at the top while their posts scroll past.
+
 ## 2026-12-04 — flags in the language switcher
 
 ### Added
