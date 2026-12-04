@@ -2,6 +2,12 @@
 
 nocturne has no tagged releases; sites import `main` as a Hugo Module. Version entries below record the earlier standalone releases, when the theme was named tsuki; later changes are grouped under dated headings. Format follows [Keep a Changelog](https://keepachangelog.com/).
 
+## 2026-12-04 — code font order
+
+### Changed
+
+- The code font stack is JetBrains Mono, Cascadia Mono, SF Mono, `ui-monospace`, Menlo, Consolas, then the generic `monospace`. Safari reaches SF Mono through `ui-monospace`; Chrome and Firefox on a Mac, which do not support it, show Menlo; Windows shows Cascadia Mono or Consolas.
+
 ## 2026-12-04 — pinned archive headings
 
 ### Changed
