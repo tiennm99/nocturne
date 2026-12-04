@@ -12,6 +12,10 @@ nocturne has no tagged releases; sites import `main` as a Hugo Module. Version e
 
 - The text font stack is Geist, then the system fonts; Inter and Be Vietnam Pro are gone from it.
 
+### Removed
+
+- The unused `--nocturne-font-serif` token: no style used it.
+
 ## 2026-12-04 — code font order
 
 ### Changed
