@@ -76,9 +76,6 @@ li:last-child > .post-card { border-block-end: none; }
 }
 .post-meta .post-date,
 .post-meta .reading-time { color: var(--nocturne-fg-subtle); }
-.post-meta .post-tags a {
-  color: var(--nocturne-fg-muted);
-}
 
 .post-content { font-size: var(--nocturne-fs-lg); }
 .post-content :is(h2, h3, h4) { scroll-margin-block-start: 6rem; }

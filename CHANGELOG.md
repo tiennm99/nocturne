@@ -2,6 +2,12 @@
 
 nocturne has no tagged releases; sites import `main` as a Hugo Module. Version entries below record the earlier standalone releases, when the theme was named tsuki; later changes are grouped under dated headings. Format follows [Keep a Changelog](https://keepachangelog.com/).
 
+## 2026-12-04 — tags only at the bottom of a post
+
+### Changed
+
+- A post's tags are listed only in its footer, below the content. The meta line under the title no longer repeats them, and the unused `.post-meta .post-tags` style is gone.
+
 ## 2026-11-27 — theme config holds only what Hugo merges
 
 ### Removed

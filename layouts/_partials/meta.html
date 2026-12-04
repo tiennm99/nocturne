@@ -19,14 +19,5 @@
     {{ i18n "wordCount" (dict "Count" .WordCount) | default (printf "%d words" .WordCount) }}
   </span>
   {{- end }}
-  {{/* Categories are deliberately not surfaced here; the `categories` taxonomy is routing-only. */}}
-  {{/* Tag plural is part of the theme contract — see docs/config.md. */}}
-  {{- with .GetTerms "tags" }}
-  <span class="post-tags">
-    {{- range $i, $term := . -}}
-    {{- if $i }}, {{ end -}}
-    <a href="{{ $term.RelPermalink }}">#{{ $term.LinkTitle }}</a>
-    {{- end -}}
-  </span>
-  {{- end }}
+  {{/* Tags and categories are not surfaced here: tags are listed in the post footer, and categories show only as the optional categoryChip above the title. */}}
 </div>
