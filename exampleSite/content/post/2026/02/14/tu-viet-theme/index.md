@@ -62,7 +62,7 @@ The theme puts Vietnamese first, so the text got the most care.
 
 ### Fonts with every diacritic
 
-The theme ships its own fonts, Geist for text and JetBrains Mono for code, so every reader sees the same letters on any OS. Both cover the full Vietnamese alphabet, and the Vietnamese file loads only on pages that use it. What you want to avoid is a font missing a few glyphs like "ữ" or "ặ", leaving a single word set in two typefaces.
+The theme ships its own fonts, Geist for text and Geist Mono for code, so every reader sees the same letters on any OS. Both cover the full Vietnamese alphabet, and the Vietnamese file loads only on pages that use it. What you want to avoid is a font missing a few glyphs like "ữ" or "ặ", leaving a single word set in two typefaces.
 
 ### Line height
 

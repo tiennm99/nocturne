@@ -2,6 +2,13 @@
 
 nocturne has no tagged releases; sites import `main` as a Hugo Module. Version entries below record the earlier standalone releases, when the theme was named tsuki; later changes are grouped under dated headings. Format follows [Keep a Changelog](https://keepachangelog.com/).
 
+## 2026-12-04 — Geist Mono for code
+
+### Changed
+
+- Code uses Geist Mono, bundled like Geist (Latin, Latin Extended, Vietnamese, plus a box-drawing file for tree and table output); JetBrains Mono is gone from the theme.
+- Simpler fallbacks: text is `"Geist", system-ui, sans-serif`; code is `"Geist Mono", ui-monospace, Menlo, Consolas, monospace` (`ui-monospace` for Safari, Menlo for other Mac browsers, Consolas for Windows, `monospace` for the rest).
+
 ## 2026-12-04 — bundled Geist and JetBrains Mono
 
 ### Added

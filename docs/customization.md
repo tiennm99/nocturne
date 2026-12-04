@@ -76,8 +76,8 @@ Use `currentColor` for fill/stroke so icons inherit text color in light and dark
 
 The theme bundles its fonts, so text looks the same on every OS:
 
-- **Geist** for text (`--nocturne-font-sans`) and **JetBrains Mono** for code (`--nocturne-font-mono`), both under the SIL Open Font License 1.1.
-- `assets/css/fonts.css` declares them, with fingerprinted URLs, as Latin, Latin Extended and Vietnamese files. A browser fetches only the files a page's characters need, and the italic files only when italic text appears. Every page preloads the Latin Geist file.
+- **Geist** for text (`--nocturne-font-sans`) and **Geist Mono** for code (`--nocturne-font-mono`), both under the SIL Open Font License 1.1.
+- `assets/css/fonts.css` declares them, with fingerprinted URLs, as Latin, Latin Extended and Vietnamese files, plus a box-drawing file for Geist Mono. A browser fetches only the files a page's characters need, and the italic files only when italic text appears. Every page preloads the Latin Geist file.
 - Chinese, Japanese and Korean text uses the reader's system fonts, which come after Geist in the stack.
 
 To use other fonts, override `--nocturne-font-sans` or `--nocturne-font-mono` (see "Override design tokens" above) and add their `@font-face` rules to your custom CSS. A browser never downloads a bundled file the page does not use, except the preloaded Latin Geist file.
