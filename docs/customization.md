@@ -72,28 +72,15 @@ Use `currentColor` for fill/stroke so icons inherit text color in light and dark
 </svg>
 ```
 
-## Self-host fonts
+## Fonts
 
-The theme stack is `"Inter", "Be Vietnam Pro", system-ui, ...`. The first two fall back to system fonts when missing. To self-host:
+The theme bundles its fonts, so text looks the same on every OS:
 
-1. Subset Be Vietnam Pro + Inter to `vietnamese,latin` ranges.
-2. Drop the woff2 files into `static/fonts/`.
-3. Add `@font-face` declarations in `assets/css/custom.css`, loaded from the `head/custom.html` hook (see "Override design tokens" above).
+- **Geist** for text (`--nocturne-font-sans`) and **JetBrains Mono** for code (`--nocturne-font-mono`), both under the SIL Open Font License 1.1.
+- `assets/css/fonts.css` declares them, with fingerprinted URLs, as Latin, Latin Extended and Vietnamese files. A browser fetches only the files a page's characters need, and the italic files only when italic text appears. Every page preloads the Latin Geist file.
+- Chinese, Japanese and Korean text uses the reader's system fonts, which come after Geist in the stack.
 
-```css
-@font-face {
-  font-family: "Inter";
-  src: url("/fonts/Inter-VariableFont_slnt,wght.woff2") format("woff2-variations");
-  font-weight: 100 900;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Be Vietnam Pro";
-  src: url("/fonts/BeVietnamPro-Regular.woff2") format("woff2");
-  font-weight: 400;
-  font-display: swap;
-}
-```
+To use other fonts, override `--nocturne-font-sans` or `--nocturne-font-mono` (see "Override design tokens" above) and add their `@font-face` rules to your custom CSS. A browser never downloads a bundled file the page does not use, except the preloaded Latin Geist file.
 
 ## Override colors per-page
 

@@ -62,7 +62,7 @@ Theme ưu tiên tiếng Việt, nên phần chữ được chăm kỹ nhất.
 
 ### Phông có đủ dấu {#phong-co-du-dau}
 
-Chuỗi phông bắt đầu bằng Inter và Be Vietnam Pro, rồi lùi về phông hệ thống. Cả hai đều có đủ dấu tiếng Việt; nếu máy không có, phông hệ thống hiện đại cũng hiển thị tốt. Thứ cần tránh là phông thiếu vài ký tự như "ữ" hay "ặ", khiến một chữ lẫn hai kiểu phông.
+Theme tự mang phông riêng, Geist cho chữ và JetBrains Mono cho mã, nên người đọc thấy cùng một kiểu chữ trên mọi hệ điều hành. Cả hai đều có đủ dấu tiếng Việt, và tệp tiếng Việt chỉ tải trên trang có dùng đến. Thứ cần tránh là phông thiếu vài ký tự như "ữ" hay "ặ", khiến một chữ lẫn hai kiểu phông.
 
 ### Khoảng cách dòng
 

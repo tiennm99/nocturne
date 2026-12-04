@@ -2,6 +2,16 @@
 
 nocturne has no tagged releases; sites import `main` as a Hugo Module. Version entries below record the earlier standalone releases, when the theme was named tsuki; later changes are grouped under dated headings. Format follows [Keep a Changelog](https://keepachangelog.com/).
 
+## 2026-12-04 — bundled Geist and JetBrains Mono
+
+### Added
+
+- The theme ships Geist (text) and JetBrains Mono (code), both SIL OFL 1.1, as Latin, Latin Extended and Vietnamese files in `assets/fonts/`, declared by `assets/css/fonts.css` with fingerprinted URLs. Text looks the same on every OS. A browser fetches only the files a page needs, and every page preloads the Latin Geist file.
+
+### Changed
+
+- The text font stack is Geist, then the system fonts; Inter and Be Vietnam Pro are gone from it.
+
 ## 2026-12-04 — code font order
 
 ### Changed
